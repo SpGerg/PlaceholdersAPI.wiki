@@ -69,5 +69,5 @@ public static void OnPlayerJump(JumpingEventArgs ev)
 }
 ```
 
-![First broadcast](https://ibb.co/qJrxNXH)
-![First broadcast](https://ibb.co/vVrwZ9h)
+![First broadcast](https://i.imgur.com/3bd0xbR.png)
+![First broadcast](https://i.imgur.com/YwSAORa.png)
