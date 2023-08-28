@@ -8,5 +8,12 @@ You need add to server:
 You can find it in releases.
 
 # Using
-## Some config
-some_text: "Im want some coffee {coffee-plugin_cappuccino}"
+
+Placeholder example:
+> color_red
+
+> 939_ability01_cooldown
+
+> server_welcome_message
+
+You can using placeholders in configs (If the plugin supports placeholders api)
