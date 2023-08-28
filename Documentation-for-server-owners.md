@@ -7,8 +7,7 @@ You need add to server:
 
 You can find it in releases.
 
-# Using
-
+# About
 Placeholder example:
 > color_red
 
@@ -16,4 +15,8 @@ Placeholder example:
 
 > server_welcome_message
 
+# Using
 You can using placeholders in configs (If the plugin supports placeholders api)
+
+
+
