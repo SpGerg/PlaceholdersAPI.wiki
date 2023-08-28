@@ -71,3 +71,40 @@ public static void OnPlayerJump(JumpingEventArgs ev)
 
 ![First broadcast](https://i.imgur.com/YwSAORa.png)
 ![Second broadcast](https://i.imgur.com/3bd0xbR.png)
+
+# Color
+You can set placeholder color with IPlaceholderColor interface.
+Example:
+```cs
+public class ColorPlaceholder : IPlaceholder, IPlaceholderColor
+{
+    public string Name => "Color placeholder";
+
+    public string Identifier => "color";
+
+    public string Author => "SpGerg";
+
+    public string Description => "Color placeholder lol";
+
+    public ConsoleColor Color { get; set; } = ConsoleColor.Green;
+
+    public string OnPlaceholderRequest(Player player, string identifier)
+    {
+        if (identifier == "red")
+        {
+            Color = ConsoleColor.Red;
+
+            return "red placeholder";
+        }
+
+        Color = ConsoleColor.Green;
+        return "green placeholder";
+        }
+}
+```
+```cs
+public static void OnPlayerHurting(HurtingEventArgs ev)
+{
+    ev.Player.Broadcast(2, PLAPI.SetPlaceholders(ev.Player, "Im need {color_red} placeholder! and {color_weotghjwet}. And i can using other placeholders {cool_placeholder}!"));
+}
+```
