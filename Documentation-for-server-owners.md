@@ -1,4 +1,4 @@
-#Plugins
+# Plugins
 
 You need add to server:
 > Placeholders
