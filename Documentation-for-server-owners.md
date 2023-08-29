@@ -16,7 +16,7 @@ Placeholder example:
 > server_welcome_message
 
 # Using
-You can using placeholders in configs (If the plugin supports placeholders api)
+You can using placeholders in configs, because all placeholders in configs be replaced (if it just string).
 
 
 
