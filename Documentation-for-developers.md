@@ -69,6 +69,8 @@ public static void OnPlayerJump(JumpingEventArgs ev)
 }
 ```
 
+All placeholders be automatically changing in configs (with IPlaceholderHook interface).
+
 ![First broadcast](https://i.imgur.com/YwSAORa.png)
 ![Second broadcast](https://i.imgur.com/3bd0xbR.png)
 
