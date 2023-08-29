@@ -76,6 +76,8 @@ All placeholders be automatically changing in configs (with IPlaceholderHook int
 
 # Color
 You can set placeholder color with IPlaceholderColor interface.
+But there is a problem that placeholders do not change at OnEnable. I can't find out the cause of this problem.
+
 Example:
 ```cs
 public class ColorPlaceholder : IPlaceholder, IPlaceholderColor
