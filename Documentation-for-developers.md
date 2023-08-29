@@ -69,7 +69,7 @@ public static void OnPlayerJump(JumpingEventArgs ev)
 }
 ```
 
-All placeholders be automatically changing in configs (with IPlaceholderHook interface).
+All placeholders be automatically changing in configs (with IPlaceholderHook interface, and if it just string).
 But there is a problem that placeholders do not change at OnEnable. I can't find out the cause of this problem.
 
 ![First broadcast](https://i.imgur.com/YwSAORa.png)
